@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <title>Cookie/Token 获取器</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Cookie/Token 获取器</h1>
+      <div class="site">
+        <span>站点：</span><code id="origin">...</code>
+      </div>
+
+      <div class="controls">
+        <button id="copyAllBtn">一键采集并复制</button>
+        <span id="status" class="status"></span>
+      </div>
+
+      <div class="summary" id="summary"></div>
+
+      <pre id="output" class="output" aria-label="采集结果预览"></pre>
+      <div class="tips">提示：首次使用会请求当前站点权限以读取其 Cookie。</div>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>

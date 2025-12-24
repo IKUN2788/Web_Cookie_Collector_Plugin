@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Cookie & Token Getter",
+  "version": "0.2.0",
+  "description": "获取当前网站的所有 Cookie 和常见 Token；支持每分钟自动复制并写入文件。",
+  "permissions": [
+    "cookies",
+    "storage",
+    "activeTab",
+    "scripting",
+    "alarms",
+    "downloads",
+    "clipboardWrite"
+  ],
+  "host_permissions": [
+    "https://beyond.sf-express.com/*",
+    "http://127.0.0.1/*"
+  ],
+  "optional_host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "src/background.js"
+  },
+  "action": {
+    "default_title": "获取 Cookie/Token",
+    "default_popup": "src/popup.html"
+  }
+}
