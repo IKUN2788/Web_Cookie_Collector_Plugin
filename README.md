@@ -1,3 +1,5 @@
+<img width="569" height="529" alt="image" src="https://github.com/user-attachments/assets/afa94b52-ed9c-4a2a-be75-64787b12c95d" />
+
 # Cookie & Token Getter
 
 一个轻量的 Chrome/Edge 浏览器扩展，用于在当前站点下采集：
